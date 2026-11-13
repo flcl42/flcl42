@@ -6,16 +6,11 @@
 ## AI
 
 - [kanban-fs](https://github.com/flcl42/kanban-fs) - VS Code Kanban board backed by folders and Markdown files, with optional agent runner.
-- [coder](https://github.com/flcl42/coder) - detachable Codex wrapper for long-running terminal sessions.
-- [gptcheck](https://github.com/flcl42/gptcheck) - AI limits status icons
+- [limits](https://github.com/flcl42/limits) - LLMs limits + resources status icons
 - [bonk](https://github.com/flcl42/bonk) - notification sounds, ask ai to call it on complation or so
-
-## Git
-
-- [pr](https://github.com/flcl42/pr) - compact PR dashboard, opener, and notification cleaner.
 
 ## Other Tools
 
-- [nfy](https://github.com/flcl42/notify) - encrypted Android notifications from a tiny CLI, delivered through FCM without a persistent connection.
-- [powder](https://github.com/flcl42/powder) - VS Code password encryption helper.
+- [nfy](https://github.com/flcl42/notify) - e2e encrypted Android notifications from a tiny CLI, delivered through FCM without a persistent connection.
+- [powder](https://github.com/flcl42/powder) - store your passwords encrypted with master password in text files, VS code extension
 - [snoopest](https://github.com/flcl42/snoopest) - HTTP/WebSocket proxy logger.
