@@ -1,6 +1,6 @@
 ## Eth
 
-- [bls-net](https://github.com/flcl42/bls-net) - efficient C# rewrite of [Supranational blst](https://github.com/supranational/blst) for BLS12-381 cryptography on .NET.
+- [bls-net](https://github.com/flcl42/bls-net) - efficient .NET rewrite of [Supranational blst](https://github.com/supranational/blst) for BLS12-381 cryptography.
 - [rlp](https://github.com/flcl42/rlp) - error-tolerant RLP parser and colored hex inspector.
 
 ## AI
