@@ -1,6 +1,6 @@
 ## Ethereum and Cryptography
 
-- [Nethermind's NethermindEth/nethermind-pq](https://github.com/NethermindEth/nethermind-pq) - fast post-quantum signatures, common and Ethereum specific ones, 100% .NET.<br>
+- [Nethermind's nethermind-pq](https://github.com/NethermindEth/nethermind-pq) - fast post-quantum signatures, common and Ethereum specific ones, 100% .NET.<br>
   Easy to read guide on how they work, fascinating stuff!: https://docs.flcl.me/pq-p2p/26-hash-based-signatures/
 - [bls-net](https://github.com/flcl42/bls-net) - efficient .NET rewrite of [Supranational blst](https://github.com/supranational/blst) for BLS12-381 cryptography.
 - [rlp](https://github.com/flcl42/rlp) - error-tolerant RLP parser and colored hex inspector.
